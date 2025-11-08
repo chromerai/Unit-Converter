@@ -1,0 +1,14 @@
+{
+  "name": "unit-convertor",
+  "description": "a simple unit convertor application",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}

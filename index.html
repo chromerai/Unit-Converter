@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div id="input-section">
+            <h3>Metric/Imperial Unit Conversion</h3>
+            <div id="input-container">
+                <input type="number" id="input-num" class="input-element">
+                <button id="btn" class="input-element">Convert</button>
+            </div>
+        </div>
+        <div id="results-section">
+            <div class="result-container" id="container-length">
+                <div class="container-header">Length (Metre/Feet)</div>
+                <div class="container-content">1 meter = 3.281 feet | 1 foot = 0.305 meter</div>
+            </div>
+            <div class="result-container" id="container-volume">
+                <div class="container-header">Volume (Liters/Gallon)</div>
+                <div class="container-content">1 liter = 0.264 gallons | 1 gallon = 3.785 liters</div>
+            </div>
+            <div class="result-container" id="container-mass">
+                <div class="container-header">Mass (Kilograms/Pounds)</div>
+                <div class="container-content">1 kilogram = 2.205 pounds | 1 pound = 0.454 kilograms</div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
